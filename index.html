@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volleyball Nation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🏐 Volleyball Nation 🏐</h1>
+    <nav>
+      <button class="tab active" data-target="server">Our Server</button>
+      <button class="tab" data-target="social">Social Media</button>
+      <button class="tab" data-target="team">Our Team</button>
+    </nav>
+  </header>
+
+  <!-- Server -->
+  <section id="server" class="active">
+    <h2>Our Server</h2>
+
+    <p><strong>🇩🇪 Deutsch:</strong></p>
+    <p>Unser Server ist der perfekte Ort, um neue Freunde zu finden und gemeinsam Roblox Volleyball Legends zu spielen. 
+    Wir organisieren regelmäßig spannende Turniere und coole Giveaways, damit unsere Community aktiv und lebendig bleibt. 
+    Sei dabei und erlebe Volleyball Nation!</p>
+
+    <p><strong>🇬🇧 English:</strong></p>
+    <p>Our server is the perfect place to make new friends and play Roblox Volleyball Legends together. 
+    We regularly host exciting tournaments and fun giveaways to keep our community active and engaged. 
+    Join us and become part of Volleyball Nation!</p>
+
+    <p><a href="https://discord.gg/cSEEtmXW23" target="_blank" class="btn">👉 Join Discord</a></p>
+  </section>
+
+  <!-- Social Media -->
+  <section id="social">
+    <h2>Unsere Creator</h2>
+    <div class="grid">
+      <a href="https://www.tiktok.com/@sabir.loco?_t=ZN-8zTHhY5o4ww&_r=1" target="_blank" class="card">
+        <img src="bilder/tiktok.png" alt="TikTok Logo" class="icon"> Sabir.svk
+      </a>
+      <a href="https://www.tiktok.com/@vbl_nation?_t=ZN-8zTKDjyvcvO&_r=1" target="_blank" class="card">
+        <img src="bilder/tiktok.png" alt="TikTok Logo" class="icon"> Rayane
+      </a>
+      <a href="https://www.tiktok.com/@calimerothechoosen?_t=ZN-8zTKHDCJx5i&_r=1" target="_blank" class="card">
+        <img src="bilder/tiktok.png" alt="TikTok Logo" class="icon"> Calimero
+      </a>
+      <a href="https://www.tiktok.com/@.akas1z?_t=ZN-8zTL7zgrgBi&_r=1" target="_blank" class="card">
+        <img src="bilder/tiktok.png" alt="TikTok Logo" class="icon"> Akashi
+      </a>
+      <a href="https://www.tiktok.com/@enjinontop?_t=ZN-8zTLUbQfy1m&_r=1" target="_blank" class="card">
+        <img src="bilder/tiktok.png" alt="TikTok Logo" class="icon"> Aetrex
+      </a>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team">
+    <h2>Unser Team</h2>
+
+    <div class="role founder">
+      <h3>👑 Founder</h3>
+      <ul><li>Calimero</li></ul>
+    </div>
+
+    <div class="role owner">
+      <h3>🧩 Owner</h3>
+      <ul><li>Louis</li><li>Abi Hefe Hefe</li></ul>
+    </div>
+
+    <div class="role coowner">
+      <h3>🤝 Co Owner</h3>
+      <ul><li>CL Rayane</li></ul>
+    </div>
+
+    <div class="role manager">
+      <h3>📊 Manager</h3>
+      <ul><li>Savio</li></ul>
+    </div>
+
+    <div class="role community">
+      <h3>🌍 Community Manager</h3>
+      <ul><li>Evan</li></ul>
+    </div>
+
+    <div class="role admin">
+      <h3>🛠️ Admin</h3>
+      <ul><li>Lquxx</li></ul>
+    </div>
+
+    <div class="role srmod">
+      <h3>⭐ Sr. Moderator</h3>
+      <ul><li>Plattin Akasahi</li></ul>
+    </div>
+
+    <div class="role mod">
+      <h3>🧑‍⚖️ Moderator</h3>
+      <ul><li>Yousef Ali</li></ul>
+    </div>
+
+    <div class="role supheader">
+      <h3>💠 Sup Header</h3>
+      <ul><li>Zenny</li><li>Aetrex</li></ul>
+    </div>
+
+    <div class="role supporter">
+      <h3>💎 Supporter</h3>
+      <ul><li>Louis</li><li>Roni</li><li>Nick</li></ul>
+    </div>
+
+    <div class="role ticket">
+      <h3>🎫 Ticket Helper</h3>
+      <ul><li>Muri</li><li>Jayden</li><li>D7ldar</li></ul>
+    </div>
+  </section>
+
+  <script>
+    // Tabs
+    const tabs = document.querySelectorAll('.tab');
+    const sections = document.querySelectorAll('section');
+
+    tabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabs.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        sections.forEach(sec => sec.classList.remove('active'));
+        document.getElementById(btn.dataset.target).classList.add('active');
+      });
+    });
+
+    // Feder Animation
+    setInterval(() => {
+      const feder = document.createElement('div');
+      feder.classList.add('feder');
+      feder.style.left = Math.random() * window.innerWidth + 'px';
+      feder.style.animationDuration = 4 + Math.random() * 2 + 's';
+      document.body.appendChild(feder);
+      feder.addEventListener('animationend', () => feder.remove());
+    }, 5000);
+  </script>
+</body>
+</html>
