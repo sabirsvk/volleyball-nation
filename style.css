@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Header */
+header { text-align: center; padding: 2rem; }
+header h1 { font-size: 3rem; color: #b57edc; }
+
+/* Navigation Tabs */
+nav { display: flex; justify-content: center; gap: 1rem; margin: 1rem 0; }
+nav button {
+  padding: 0.7rem 1.5rem; border: none; border-radius: 1rem; cursor: pointer;
+  font-weight: bold; background: rgba(75,0,130,0.3); color: white; transition: 0.3s;
+}
+nav button:hover { background: rgba(138,43,226,0.6); }
+nav button.active { background: #8a2be2; color: #fff; }
+
+/* Sections */
+section {
+  max-width: 1000px; margin: 2rem auto;
+  background: rgba(0,0,0,0.6); border-radius: 1rem; padding: 2rem; display: none;
+}
+section.active { display: block; }
+
+/* Buttons */
+.btn {
+  display: inline-block; background: #6a0dad; padding: 0.7rem 1.2rem;
+  border-radius: 0.5rem; font-weight: bold; color: white; transition: 0.3s;
+}
+.btn:hover { background: #8a2be2; }
+
+/* Social Media Cards */
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem; margin-top: 1rem;
+}
+.card {
+  display: flex; align-items: center; gap: 0.5rem;
+  background: rgba(138,43,226,0.2); padding: 1rem; border-radius: 0.7rem;
+  text-align: left; font-weight: bold; transition: transform 0.2s, background 0.3s;
+}
+.card:hover { transform: scale(1.05); background: rgba(138,43,226,0.5); }
+.icon { width: 20px; height: 20px; }
+
+/* Team Rollen */
+.role {
+  margin-bottom: 1.5rem; padding: 1rem; border-radius: 0.7rem;
+  background: rgba(75,0,130,0.3);
+}
+.role h3 { margin-bottom: 0.5rem; color: #dda0dd; }
+.role ul { list-style: none; padding: 0; margin: 0; }
+.role li { margin: 0.3rem 0; font-size: 1.1rem; color: #e0c0ff; }
+
+/* Feder Animation */
+.feder {
+  position: absolute; width: 20px; height: 20px;
+  background: url('bilder/feder.png') no-repeat center center;
+  background-size: contain;
+  top: -50px; left: 0; opacity: 0.9; pointer-events: none;
+  animation: fall linear forwards;
+}
+@keyframes fall {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0.9; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+
